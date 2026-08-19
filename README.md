@@ -1,5 +1,5 @@
 # examen3_computacionNube
-# Clasificador de Imágenes con IA
+# Clasificador de Imágenes
 
 Proyecto desarrollado para el examen práctico de **Computación en la Nube** de la **Universidad Tecnológica de Honduras (UTH)**.
 La aplicación utiliza un modelo básico de **Machine Learning** entrenado con el dataset **CIFAR-10** para identificar objetos presentes en imágenes subidas por el usuario o capturadas mediante la cámara.
